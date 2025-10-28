@@ -1,0 +1,21 @@
+﻿@model LuxuryResort.Models.Material
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Vật tư";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container py-4">
+    <div class="card shadow-sm">
+        <div class="card-header bg-warning text-white">
+            <h5 class="mb-0"><i class="fas fa-edit me-2"></i>Chỉnh sửa Vật tư</h5>
+        </div>
+        <div class="card-body">
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="MaterialId" />
+                @* Các field như Create *@
+                @Html.Partial("Create", Model)
+            </form>
+        </div>
+    </div>
+</div>

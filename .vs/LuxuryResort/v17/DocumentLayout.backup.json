@@ -1,29 +1,157 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\CNPMNC\\LuxuryResort\\",
+  "WorkspaceRootPath": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\",
   "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\materials\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\materials\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\materials\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\materials\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\materials\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\materials\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\materials\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\materials\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\materials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\materials\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\controllers\\materialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\services\\imaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\services\\imaterialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\services\\materialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\services\\materialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\data\\luxuryresortcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\data\\luxuryresortcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\services\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\services\\imomoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\services\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\services\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\migrations\\20250923143605_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\migrations\\20250923143605_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\models\\banksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\models\\banksettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\models\\availabilityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\models\\availabilityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\admin\\views\\roominstances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\roominstances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\manage\\personaldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\manage\\personaldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LuxuryResort/True/SqlTable/dbo.Bookings.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\cnpmnc\\luxuryresort\\luxuryresort\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\cnpmnc\\luxuryresort\\luxuryresort\\services\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\services\\momoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\cnpmnc\\luxuryresort\\luxuryresort\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\huflit\\cnpm_nc\\lythuyet\\resort-management-system\\luxuryresort\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\views\\booking\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\cnpmnc\\luxuryresort\\luxuryresort\\areas\\admin\\views\\roominstances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\roominstances\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|d:\\cnpmnc\\luxuryresort\\luxuryresort\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5F55ABE1-AE45-495A-968C-2E592FACA76C}|LuxuryResort\\LuxuryResort.csproj|solutionrelative:luxuryresort\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -33,83 +161,481 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "dbo.Bookings [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LuxuryResort/True/SqlTable/dbo.Bookings.sql",
-              "ToolTip": "dbo.Bookings [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-07T06:33:24.946Z",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Delete.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Delete.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Delete.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:35:54.344Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MomoService.cs",
-              "DocumentMoniker": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Services\\MomoService.cs",
-              "RelativeDocumentMoniker": "LuxuryResort\\Services\\MomoService.cs",
-              "ToolTip": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Services\\MomoService.cs",
-              "RelativeToolTip": "LuxuryResort\\Services\\MomoService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAYwD0AAABgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:05:58.467Z",
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Edit.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Edit.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:35:44.045Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\appsettings.json",
-              "RelativeDocumentMoniker": "LuxuryResort\\appsettings.json",
-              "ToolTip": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\appsettings.json",
-              "RelativeToolTip": "LuxuryResort\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-05T17:05:12.539Z",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Details.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Details.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Details.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Details.cshtml*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:35:43.397Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Views\\Booking\\Create.cshtml",
-              "RelativeDocumentMoniker": "LuxuryResort\\Views\\Booking\\Create.cshtml",
-              "ToolTip": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Views\\Booking\\Create.cshtml",
-              "RelativeToolTip": "LuxuryResort\\Views\\Booking\\Create.cshtml",
-              "ViewState": "AgIAAKIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T16:42:29.768Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_AdminLayout.cshtml",
-              "DocumentMoniker": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ToolTip": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBUAAABuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-05T16:15:42.048Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Index.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Index.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Index.cshtml*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T05:35:22.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml*",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAmwFEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:15:42.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IMomoService.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\IMomoService.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Services\\IMomoService.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\IMomoService.cs",
+              "RelativeToolTip": "LuxuryResort\\Services\\IMomoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:51:21.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LuxuryResortContext.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Data\\LuxuryResortContext.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Data\\LuxuryResortContext.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Data\\LuxuryResortContext.cs",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Data\\LuxuryResortContext.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:54:00.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Data\\SeedData.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Data\\SeedData.cs",
+              "RelativeToolTip": "LuxuryResort\\Data\\SeedData.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAAAPYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T03:27:14.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMaterialService.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\IMaterialService.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Services\\IMaterialService.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\IMaterialService.cs",
+              "RelativeToolTip": "LuxuryResort\\Services\\IMaterialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:07:20.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Material.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\Material.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Models\\Material.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\Material.cs",
+              "RelativeToolTip": "LuxuryResort\\Models\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:55:01.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Create.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Create.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Materials\\Create.cshtml*",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Materials\\Create.cshtml*",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvzwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T16:19:25.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MaterialsController.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Controllers\\MaterialsController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:18:33.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MaterialService.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\MaterialService.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Services\\MaterialService.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\MaterialService.cs",
+              "RelativeToolTip": "LuxuryResort\\Services\\MaterialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T16:07:57.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MomoService.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\MomoService.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Services\\MomoService.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Services\\MomoService.cs",
+              "RelativeToolTip": "LuxuryResort\\Services\\MomoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:05:58.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Program.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Program.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Program.cs",
+              "RelativeToolTip": "LuxuryResort\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:52:45.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250923143605_CreateIdentitySchema.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Migrations\\20250923143605_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Migrations\\20250923143605_CreateIdentitySchema.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Migrations\\20250923143605_CreateIdentitySchema.cs",
+              "RelativeToolTip": "LuxuryResort\\Migrations\\20250923143605_CreateIdentitySchema.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:55:42.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BankSettings.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\BankSettings.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Models\\BankSettings.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\BankSettings.cs",
+              "RelativeToolTip": "LuxuryResort\\Models\\BankSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:53:07.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AvailabilityViewModel.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\AvailabilityViewModel.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Models\\AvailabilityViewModel.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Models\\AvailabilityViewModel.cs",
+              "RelativeToolTip": "LuxuryResort\\Models\\AvailabilityViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:52:46.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:35:50.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
               "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
-              "ToolTip": "D:\\CNPMNC\\LuxuryResort\\LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
               "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\RoomInstances\\Index.cshtml",
-              "ViewState": "AgIAAKEBAAAAAAAAAAAgwLMBAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMABAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-10-05T15:35:54.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:11.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:16.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T10:13:26.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:15.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\appsettings.json",
+              "RelativeDocumentMoniker": "LuxuryResort\\appsettings.json",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\appsettings.json",
+              "RelativeToolTip": "LuxuryResort\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T17:05:12.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:13.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T10:05:55.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T10:05:55.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T10:05:54.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "LuxuryResort\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "LuxuryResort\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-20T09:09:14.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:59:53.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:02:27.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PersonalData.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\PersonalData.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\PersonalData.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\PersonalData.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Manage\\PersonalData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:09:46.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:20.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T08:59:52.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T09:03:26.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "dbo.Bookings.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LuxuryResort/True/SqlTable/dbo.Bookings.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/LuxuryResort/True/SqlTable/dbo.Bookings.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-07T06:33:24.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Booking\\Create.cshtml",
+              "RelativeDocumentMoniker": "LuxuryResort\\Views\\Booking\\Create.cshtml",
+              "ToolTip": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\Views\\Booking\\Create.cshtml",
+              "RelativeToolTip": "LuxuryResort\\Views\\Booking\\Create.cshtml",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:42:29.768Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 316,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

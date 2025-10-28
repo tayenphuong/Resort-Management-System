@@ -69,4 +69,6 @@ public class LuxuryResortContext : IdentityDbContext<LuxuryResortUser>
     public DbSet<Booking> Bookings { get; set; }
 
     public DbSet<RoomInstance> RoomInstances { get; set; }
+
+    public DbSet<Material> Materials { get; set; }
 }

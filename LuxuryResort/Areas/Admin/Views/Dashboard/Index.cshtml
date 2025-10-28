@@ -4,93 +4,202 @@
     ViewData["Title"] = "Dashboard";
     Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
 }
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<div class="container-fluid py-4">
+    <div class="mb-4 text-center">
+        <h1 class="fw-bold">Dashboard</h1>
+        <p class="text-muted">Tổng quan hoạt động kinh doanh ngày hôm nay, @DateTime.Now.ToString("dd/MM/yyyy").</p>
+    </div>
 
-<div class="dashboard-header">
-    <h1>Dashboard</h1>
-    <p class="subtitle">Tổng quan hoạt động kinh doanh ngày hôm nay, @DateTime.Now.ToString("dd/MM/yyyy").</p>
-</div>
-
-<div class="stats-grid">
-    <div class="stat-card">
-        <div class="stat-icon-wrapper" style="background-color: #eaf5ff;"><i class="fas fa-dollar-sign" style="color: #3498db;"></i></div>
-        <div class="stat-info">
-            <span class="stat-title">Doanh thu hôm nay</span>
-            <span class="stat-value">@Model.TodaysRevenue.ToString("N0")₫</span>
-        </div>
-    </div>
-    <div class="stat-card">
-        <div class="stat-icon-wrapper" style="background-color: #e8f7f0;"><i class="fas fa-calendar-plus" style="color: #2ecc71;"></i></div>
-        <div class="stat-info">
-            <span class="stat-title">Đặt phòng mới</span>
-            <span class="stat-value">@Model.NewBookingsCount</span>
-        </div>
-    </div>
-    <div class="stat-card">
-        <div class="stat-icon-wrapper" style="background-color: #fff8e7;"><i class="fas fa-plane-departure" style="color: #f39c12;"></i></div>
-        <div class="stat-info">
-            <span class="stat-title">Khách check-in</span>
-            <span class="stat-value">@Model.CheckInsCount</span>
-        </div>
-    </div>
-    <div class="stat-card">
-        <div class="stat-icon-wrapper" style="background-color: #fdeeee;"><i class="fas fa-plane-arrival" style="color: #e74c3c;"></i></div>
-        <div class="stat-info">
-            <span class="stat-title">Khách check-out</span>
-            <span class="stat-value">@Model.CheckOutsCount</span>
-        </div>
-    </div>
-</div>
-
-<div class="dashboard-main-grid">
-    <div class="main-column">
-        <div class="dashboard-panel">
-            <div class="panel-header">
-                <h3>Đặt phòng gần đây</h3>
-                <a href="#">Xem tất cả</a>
+    <!-- === THỐNG KÊ NHANH === -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center">
+                <div class="card-body">
+                    <div class="mb-2 text-primary fs-3"><i class="fas fa-dollar-sign"></i></div>
+                    <h6 class="text-muted">Doanh thu hôm nay</h6>
+                    <h4 class="fw-bold">@Model.TodaysRevenue.ToString("N0")₫</h4>
+                </div>
             </div>
-            <div class="panel-body">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>Khách hàng</th>
-                            <th>Hạng phòng</th>
-                            <th>Ngày nhận phòng</th>
-                            <th>Trạng thái</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @foreach (var booking in Model.RecentBookings)
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center">
+                <div class="card-body">
+                    <div class="mb-2 text-success fs-3"><i class="fas fa-calendar-plus"></i></div>
+                    <h6 class="text-muted">Đặt phòng mới</h6>
+                    <h4 class="fw-bold">@Model.NewBookingsCount</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center">
+                <div class="card-body">
+                    <div class="mb-2 text-warning fs-3"><i class="fas fa-plane-departure"></i></div>
+                    <h6 class="text-muted">Khách check-in</h6>
+                    <h4 class="fw-bold">@Model.CheckInsCount</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center">
+                <div class="card-body">
+                    <div class="mb-2 text-danger fs-3"><i class="fas fa-plane-arrival"></i></div>
+                    <h6 class="text-muted">Khách check-out</h6>
+                    <h4 class="fw-bold">@Model.CheckOutsCount</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- === DỮ LIỆU CHI TIẾT === -->
+    <div class="row g-4">
+        <!-- Cột trái: Đặt phòng gần đây -->
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0 fw-semibold">Đặt phòng gần đây</h5>
+                    <a href="#" class="text-decoration-none">Xem tất cả</a>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Khách hàng</th>
+                                    <th>Hạng phòng</th>
+                                    <th>Ngày nhận phòng</th>
+                                    <th>Trạng thái</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var booking in Model.RecentBookings)
+                                {
+                                    <tr>
+                                        <td>@booking.GuestName</td>
+                                        <td>@booking.RoomType</td>
+                                        <td>@booking.CheckInDate.ToString("dd/MM/yyyy")</td>
+                                        <td>
+                                            <span class="badge
+                                                @(booking.Status.ToLower() == "đã xác nhận" ? "bg-success" :
+                                                  booking.Status.ToLower() == "đang chờ" ? "bg-warning text-dark" :
+                                                  "bg-secondary")">
+                                                @booking.Status
+                                            </span>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cột phải: Tình trạng phòng -->
+        <div class="col-lg-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0 fw-semibold">Tình trạng phòng</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        @foreach (var status in Model.RoomStatusCounts)
                         {
-                            <tr>
-                                <td>@booking.GuestName</td>
-                                <td>@booking.RoomType</td>
-                                <td>@booking.CheckInDate.ToString("dd/MM/yyyy")</td>
-                                <td><span class="status-badge status-@booking.Status.ToLower()">@booking.Status</span></td>
-                            </tr>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <span>@status.Key</span>
+                                <span class="badge bg-primary rounded-pill">@status.Value</span>
+                            </li>
                         }
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <div class="sidebar-column">
-        <div class="dashboard-panel">
-            <div class="panel-header">
-                <h3>Tình trạng phòng</h3>
-            </div>
-            <div class="panel-body">
-                <ul class="room-status-list">
-                    @foreach (var status in Model.RoomStatusCounts)
-                    {
-                        <li>
-                            <span class="status-dot @status.Key.Replace(" & ", "").ToLower()"></span>
-                            <span>@status.Key</span>
-                            <span class="status-count">@status.Value</span>
-                        </li>
-                    }
-                </ul>
+                    </ul>
+                </div>
             </div>
         </div>
     </div>
 </div>
+<!-- === BIỂU ĐỒ === -->
+<div class="row g-4 mt-4">
+    <!-- Biểu đồ doanh thu -->
+    <div class="col-lg-8">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-white">
+                <h5 class="mb-0 fw-semibold">Doanh thu 7 ngày gần nhất</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="revenueChart" height="120"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ loại phòng -->
+    <div class="col-lg-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-white">
+                <h5 class="mb-0 fw-semibold">Tỉ lệ đặt phòng theo loại phòng</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="roomTypeChart" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    // ======== DỮ LIỆU GIẢ ĐỊNH ========
+    // Doanh thu 7 ngày gần nhất
+    const revenueLabels = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'CN'];
+    const revenueData = [12000000, 15000000, 18000000, 13000000, 17000000, 20000000, 22000000];
+
+    const revenueChart = new Chart(document.getElementById('revenueChart'), {
+        type: 'bar',
+        data: {
+            labels: revenueLabels,
+            datasets: [{
+                label: 'Doanh thu (VNĐ)',
+                data: revenueData,
+                backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                borderColor: 'rgba(54, 162, 235, 1)',
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: { beginAtZero: true }
+            },
+            plugins: {
+                legend: { display: false }
+            }
+        }
+    });
+
+    // ======== TỈ LỆ ĐẶT PHÒNG THEO LOẠI ========
+    const roomTypeLabels = ['Standard', 'Deluxe', 'Suite', 'Villa'];
+    const roomTypeData = [40, 30, 20, 10];
+
+    const roomTypeChart = new Chart(document.getElementById('roomTypeChart'), {
+        type: 'pie',
+        data: {
+            labels: roomTypeLabels,
+            datasets: [{
+                data: roomTypeData,
+                backgroundColor: [
+                    'rgba(54, 162, 235, 0.7)',
+                    'rgba(75, 192, 192, 0.7)',
+                    'rgba(255, 206, 86, 0.7)',
+                    'rgba(255, 99, 132, 0.7)'
+                ],
+                borderColor: '#fff',
+                borderWidth: 2
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { position: 'bottom' }
+            }
+        }
+    });
+</script>
+

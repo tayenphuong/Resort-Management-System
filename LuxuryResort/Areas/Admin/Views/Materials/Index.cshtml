@@ -1,0 +1,68 @@
+﻿@model IEnumerable<LuxuryResort.Models.Material>
+
+@{
+    ViewData["Title"] = "Quản lý Vật tư";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container-fluid px-4">
+    <h2 class="my-4 text-primary"><i class="fas fa-boxes me-2"></i>Quản lý Vật tư</h2>
+
+    <div class="mb-3 text-end">
+        <a asp-action="Create" class="btn btn-success">
+            <i class="fas fa-plus"></i> Thêm Vật tư
+        </a>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <table id="materialsTable" class="table table-bordered table-hover align-middle">
+                <thead class="table-light">
+                    <tr class="text-center">
+                        <th>Tên vật tư</th>
+                        <th>Mô tả</th>
+                        <th>Số lượng</th>
+                        <th>Đơn giá (₫)</th>
+                        <th>Ngày nhập</th>
+                        <th style="width: 150px;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.MaterialName</td>
+                            <td>@item.Description</td>
+                            <td class="text-center">@item.QuantityInStock</td>
+                            <td class="text-end">@item.UnitPrice.ToString("N0")</td>
+                            <td>@item.DateAdded.ToString("dd/MM/yyyy")</td>
+                            <td class="text-center">
+                                <a asp-action="Edit" asp-route-id="@item.MaterialId" class="btn btn-sm btn-primary me-1">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-action="Details" asp-route-id="@item.MaterialId" class="btn btn-sm btn-info me-1">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.MaterialId" class="btn btn-sm btn-danger">
+                                    <i class="fas fa-trash-alt"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('#materialsTable').DataTable({
+                language: {
+                    url: "//cdn.datatables.net/plug-ins/1.13.6/i18n/vi.json"
+                }
+            });
+        });
+    </script>
+}

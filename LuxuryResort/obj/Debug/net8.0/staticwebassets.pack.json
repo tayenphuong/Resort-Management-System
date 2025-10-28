@@ -1,0 +1,465 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\LuxuryResort.bundle.scp.css",
+      "PackagePath": "staticwebassets\\LuxuryResort.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\about.css",
+      "PackagePath": "staticwebassets\\css\\about.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\admin-layout.css",
+      "PackagePath": "staticwebassets\\css\\admin-layout.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\admin-login.css",
+      "PackagePath": "staticwebassets\\css\\admin-login.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\admin-management.css",
+      "PackagePath": "staticwebassets\\css\\admin-management.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\availability-royal.css",
+      "PackagePath": "staticwebassets\\css\\availability-royal.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\booking-royal.css",
+      "PackagePath": "staticwebassets\\css\\booking-royal.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\booking.css",
+      "PackagePath": "staticwebassets\\css\\booking.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\bungalow-details.css",
+      "PackagePath": "staticwebassets\\css\\bungalow-details.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\confirmation.css",
+      "PackagePath": "staticwebassets\\css\\confirmation.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\contact.css",
+      "PackagePath": "staticwebassets\\css\\contact.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\dashboard.css",
+      "PackagePath": "staticwebassets\\css\\dashboard.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\deluxe-city.css",
+      "PackagePath": "staticwebassets\\css\\deluxe-city.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\dining.css",
+      "PackagePath": "staticwebassets\\css\\dining.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\facilities.css",
+      "PackagePath": "staticwebassets\\css\\facilities.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\homepage-luxe.css",
+      "PackagePath": "staticwebassets\\css\\homepage-luxe.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\homepage.css",
+      "PackagePath": "staticwebassets\\css\\homepage.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\offers.css",
+      "PackagePath": "staticwebassets\\css\\offers.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\payment-code.css",
+      "PackagePath": "staticwebassets\\css\\payment-code.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\presidential-suite.css",
+      "PackagePath": "staticwebassets\\css\\presidential-suite.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\room-details.css",
+      "PackagePath": "staticwebassets\\css\\room-details.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\rooms-showcase.css",
+      "PackagePath": "staticwebassets\\css\\rooms-showcase.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\rooms.css",
+      "PackagePath": "staticwebassets\\css\\rooms.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\success.css",
+      "PackagePath": "staticwebassets\\css\\success.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\superior-journey.css",
+      "PackagePath": "staticwebassets\\css\\superior-journey.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\villa-details.css",
+      "PackagePath": "staticwebassets\\css\\villa-details.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\css\\villa.css",
+      "PackagePath": "staticwebassets\\css\\villa.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\12971315-uhd_2560_1440_30fps.mp4",
+      "PackagePath": "staticwebassets\\lib\\12971315-uhd_2560_1440_30fps.mp4"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\23011-332483109_small.mp4",
+      "PackagePath": "staticwebassets\\lib\\23011-332483109_small.mp4"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\BBQ.png",
+      "PackagePath": "staticwebassets\\lib\\BBQ.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\Bar.png",
+      "PackagePath": "staticwebassets\\lib\\Bar.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\PremiumDeluxeOcean.png",
+      "PackagePath": "staticwebassets\\lib\\PremiumDeluxeOcean.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\PresidentialSuite.png",
+      "PackagePath": "staticwebassets\\lib\\PresidentialSuite.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\PrivatePool.png",
+      "PackagePath": "staticwebassets\\lib\\PrivatePool.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\beachresort.png",
+      "PackagePath": "staticwebassets\\lib\\beachresort.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bed.png",
+      "PackagePath": "staticwebassets\\lib\\bed.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\child.png",
+      "PackagePath": "staticwebassets\\lib\\child.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\chill.png",
+      "PackagePath": "staticwebassets\\lib\\chill.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\city.png",
+      "PackagePath": "staticwebassets\\lib\\city.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\gym.png",
+      "PackagePath": "staticwebassets\\lib\\gym.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\k.png",
+      "PackagePath": "staticwebassets\\lib\\k.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\k1.png",
+      "PackagePath": "staticwebassets\\lib\\k1.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\livingroom.png",
+      "PackagePath": "staticwebassets\\lib\\livingroom.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\pool.png",
+      "PackagePath": "staticwebassets\\lib\\pool.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\private.png",
+      "PackagePath": "staticwebassets\\lib\\private.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\r.png",
+      "PackagePath": "staticwebassets\\lib\\r.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\r1.png",
+      "PackagePath": "staticwebassets\\lib\\r1.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\resort.png",
+      "PackagePath": "staticwebassets\\lib\\resort.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\spa.png",
+      "PackagePath": "staticwebassets\\lib\\spa.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\sspa.png",
+      "PackagePath": "staticwebassets\\lib\\sspa.png"
+    },
+    {
+      "Id": "D:\\HUFLIT\\CNPM_NC\\LyThuyet\\Resort-Management-System\\LuxuryResort\\wwwroot\\lib\\villa.png",
+      "PackagePath": "staticwebassets\\lib\\villa.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.LuxuryResort.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.LuxuryResort.props",
+      "PackagePath": "build\\LuxuryResort.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.LuxuryResort.props",
+      "PackagePath": "buildMultiTargeting\\LuxuryResort.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.LuxuryResort.props",
+      "PackagePath": "buildTransitive\\LuxuryResort.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

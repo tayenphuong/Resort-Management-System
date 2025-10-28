@@ -1,11 +1,15 @@
-﻿using LuxuryResort.Areas.Identity.Data;
+using LuxuryResort.Areas.Identity.Data;
 using LuxuryResort.Data;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using LuxuryResort.Models;
+using LuxuryResort.Services;
 var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("LuxuryResortContextConnection") ?? throw new InvalidOperationException("Connection string 'LuxuryResortContextConnection' not found.");
 
 builder.Services.AddDbContext<LuxuryResortContext>(options => options.UseSqlServer(connectionString));
+
+
 
 builder.Services.AddIdentity<LuxuryResortUser, IdentityRole>() 
     .AddDefaultTokenProviders()
@@ -23,6 +27,9 @@ builder.Services.AddSession(options =>
     options.Cookie.HttpOnly = true;
     options.Cookie.IsEssential = true;
 });
+
+builder.Services.AddScoped<IMaterialService, MaterialService>();
+
 
 var app = builder.Build();
 

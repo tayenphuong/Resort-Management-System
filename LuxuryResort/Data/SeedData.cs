@@ -59,6 +59,8 @@ namespace LuxuryResort.Data
 
             await SeedRooms(serviceProvider);
             await SeedRoomInstances(serviceProvider);
+            await SeedMaterials(serviceProvider);
+
         }
 
         private static async Task SeedRooms(IServiceProvider serviceProvider)
@@ -268,5 +270,61 @@ namespace LuxuryResort.Data
             context.RoomInstances.AddRange(roomInstances);
             await context.SaveChangesAsync();
         }
+
+        private static async Task SeedMaterials(IServiceProvider serviceProvider)
+        {
+            var context = serviceProvider.GetRequiredService<LuxuryResortContext>();
+
+            // Nếu đã có dữ liệu thì bỏ qua
+            if (context.Materials.Any())
+                return;
+
+            context.Materials.AddRange(
+                new LuxuryResort.Models.Material
+                {
+                    MaterialName = "Bath Towel",
+                    Description = "Soft cotton towel for hotel bathrooms.",
+                    QuantityInStock = 200,
+                    UnitPrice = 50000m,
+                    DateAdded = DateTime.Now
+                },
+                new LuxuryResort.Models.Material
+                {
+                    MaterialName = "Shampoo Bottle",
+                    Description = "200ml shampoo bottle for guest rooms.",
+                    QuantityInStock = 500,
+                    UnitPrice = 30000m,
+                    DateAdded = DateTime.Now
+                },
+               new LuxuryResort.Models.Material
+               {
+                    MaterialName = "Mineral Water",
+                    Description = "500ml water bottle for minibar.",
+                    QuantityInStock = 1000,
+                    UnitPrice = 10000m,
+                    DateAdded = DateTime.Now
+                },
+                new LuxuryResort.Models.Material
+                {
+                    MaterialName = "Toothbrush Kit",
+                    Description = "Disposable toothbrush and toothpaste set.",
+                    QuantityInStock = 300,
+                    UnitPrice = 20000m,
+                    DateAdded = DateTime.Now
+                },
+                new LuxuryResort.Models.Material
+                {
+                    MaterialName = "Slippers",
+                    Description = "Soft hotel slippers for each guest room.",
+                    QuantityInStock = 400,
+                    UnitPrice = 25000m,
+                    DateAdded = DateTime.Now
+                }
+            );
+
+            await context.SaveChangesAsync();
+        }
+
+
     }
 }

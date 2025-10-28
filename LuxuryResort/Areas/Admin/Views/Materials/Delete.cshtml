@@ -1,0 +1,28 @@
+﻿@model LuxuryResort.Models.Material
+
+@{
+    ViewData["Title"] = "Xóa Vật tư";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container py-4">
+    <div class="card border-danger shadow-sm">
+        <div class="card-header bg-danger text-white">
+            <h5><i class="fas fa-trash-alt me-2"></i>Xác nhận Xóa</h5>
+        </div>
+        <div class="card-body">
+            <p>Bạn có chắc chắn muốn xóa vật tư sau không?</p>
+            <ul>
+                <li><strong>Tên vật tư:</strong> @Model.MaterialName</li>
+                <li><strong>Mô tả:</strong> @Model.Description</li>
+                <li><strong>Số lượng:</strong> @Model.QuantityInStock</li>
+                <li><strong>Đơn giá:</strong> @Model.UnitPrice.ToString("N0") ₫</li>
+            </ul>
+            <form asp-action="DeleteConfirmed" method="post">
+                <input type="hidden" asp-for="MaterialId" />
+                <a asp-action="Index" class="btn btn-secondary me-2">Hủy</a>
+                <button type="submit" class="btn btn-danger">Xóa</button>
+            </form>
+        </div>
+    </div>
+</div>

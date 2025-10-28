@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LuxuryResort")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9720fcae8a690495280563a384010f8f49ac3b30")]
 [assembly: System.Reflection.AssemblyProductAttribute("LuxuryResort")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LuxuryResort")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
